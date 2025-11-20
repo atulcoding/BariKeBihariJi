@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>श्री बिहारी जी मंदिर - Bari Mahatain</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2 data-translate="logo">श्री बिहारी जी मंदिर</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link" data-translate="nav.home">Home</a></li>
+                <li><a href="#history" class="nav-link" data-translate="nav.history">History</a></li>
+                <li><a href="#events-history" class="nav-link" data-translate="nav.events">Annual Events</a></li>
+                <li><a href="#updates" class="nav-link" data-translate="nav.updates">Latest Updates</a></li>
+                <li><a href="#sevak" class="nav-link" data-translate="nav.sevak">Temple Sevak</a></li>
+                <li><a href="#donate" class="nav-link donate-btn-nav" data-translate="nav.donate">Donate</a></li>
+            </ul>
+            <div class="language-selector">
+                <select id="languageSelect" class="language-dropdown">
+                    <option value="hi">हिंदी</option>
+                    <option value="en">English</option>
+                </select>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Floating Donate Button (Left Side) -->
+    <a href="#donate" class="floating-donate-btn">
+        <span>💚</span>
+        <span class="donate-text" data-translate="nav.donate">Donate</span>
+    </a>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+        <div class="temple-background"></div>
+        <div class="home-content">
+            <div class="bihari-ji-image">
+                <img src="images/bihari-ji-altar.jpg" alt="श्री बिहारी जी">
+            </div>
+            <h1 class="main-title" data-translate="home.title">श्री बिहारी जी मंदिर</h1>
+            <p class="subtitle" data-translate="home.subtitle">Bari Mahatain Village</p>
+            <p class="tagline" data-translate="home.tagline">भगवान कृष्ण की कृपा से सभी को आशीर्वाद</p>
+        </div>
+    </section>
+
+    <!-- History Section -->
+    <section id="history" class="history-section">
+        <div class="container">
+            <h2 class="section-title" data-translate="history.title">मंदिर का इतिहास</h2>
+            <div class="history-content">
+                <div class="history-image">
+                    <img src="images/temple-exterior.jpg" alt="Temple Exterior">
+                </div>
+                <div class="history-text">
+                    <p class="history-intro">
+                        <strong data-translate="history.intro">200 वर्षों से अधिक की पवित्र परंपरा</strong>
+                    </p>
+                    <p data-translate="history.para1">
+                        श्री बिहारी जी मंदिर लगभग 200 वर्षों से बारी महतैन गाँव की आस्था और भक्ति का केंद्र रहा है। 
+                        यह मंदिर भगवान कृष्ण को समर्पित है और गाँव के लोगों की अटूट आस्था का प्रतीक है।
+                    </p>
+                    <p data-translate="history.para2">
+                        इस मंदिर की स्थापना के बाद से, बारी महतैन के लोगों ने इसे अपने परिवार के सदस्य की तरह 
+                        संभाला है। पीढ़ी दर पीढ़ी, गाँव के लोगों ने इस मंदिर की देखभाल की है, इसे सजाया है, 
+                        और भगवान बिहारी जी की सेवा में अपना जीवन समर्पित किया है।
+                    </p>
+                    <p data-translate="history.para3">
+                        मंदिर की दीवारों पर जो पुराने निशान हैं, वे सदियों की भक्ति की कहानी कहते हैं। 
+                        हर सुबह और शाम, मंदिर में आरती की आवाज़ गूंजती है, और भक्तों की भीड़ भगवान के 
+                        दर्शन के लिए आती है।
+                    </p>
+                    <p data-translate="history.para4">
+                        आज भी, बारी महतैन के लोग इस मंदिर को अपनी सबसे बड़ी धरोहर मानते हैं और 
+                        भगवान बिहारी जी की कृपा से सभी को आशीर्वाद मिलता रहता है।
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Annual Event History Section -->
+    <section id="events-history" class="events-history-section">
+        <div class="container">
+            <h2 class="section-title" data-translate="events.history.title">वार्षिक कार्यक्रमों का इतिहास</h2>
+            
+            <div class="events-history-content">
+                <div class="events-history-image">
+                    <img src="images/annual-events-combined.jpg" alt="Annual Events - Yagya, Bhagwat, Raas Leela" onerror="this.src='images/yagya-event.jpg'">
+                </div>
+                <div class="events-history-text">
+                    <p data-translate="events.history.para1">
+                        लगभग 45 वर्ष पहले, बारी महतैन गाँव में भगवान बिहारी जी की कृपा से वार्षिक कार्यक्रमों 
+                        की शुरुआत हुई। यह परंपरा आज भी जारी है और मंदिर के सेवकों के अथक प्रयासों से 
+                        हर वर्ष ये कार्यक्रम बड़े हर्षोल्लास के साथ मनाए जाते हैं।
+                    </p>
+                    <p data-translate="events.history.para2">
+                        तीन मुख्य कार्यक्रम - महा यज्ञ, भागवत कथा, और रास लीला - मंदिर के वार्षिक 
+                        कैलेंडर का महत्वपूर्ण हिस्सा हैं। इन कार्यक्रमों में गाँव और आसपास के क्षेत्रों से 
+                        हजारों भक्त भाग लेते हैं।
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- This Year 2025 Events Section -->
+    <section id="events-2025" class="events-2025-section">
+        <div class="container">
+            <h2 class="section-title" data-translate="events.2025.title">इस वर्ष 2025 के कार्यक्रम</h2>
+            
+            <div class="events-2025-date">
+                <h3 data-translate="events.2025.date">तिथि: [तिथि जोड़ें]</h3>
+            </div>
+
+            <div class="events-2025-grid">
+                <div class="event-2025-card">
+                    <div class="event-2025-icon">🔥</div>
+                    <h3 data-translate="events.yagya.title">महा यज्ञ</h3>
+                    <div class="event-2025-details">
+                        <p><strong data-translate="events.priest">पुजारी:</strong> <span data-translate="events.yagya.priest">पंडित जी का नाम</span></p>
+                        <p><strong data-translate="events.description">विवरण:</strong> <span data-translate="events.yagya.desc">पवित्र अग्नि में हवन करके भगवान की आराधना की जाती है। 
+                        यह कार्यक्रम 3 दिनों तक चलता है और हजारों भक्तों की उपस्थिति में संपन्न होता है।</span></p>
+                    </div>
+                    <div class="event-2025-image">
+                        <img src="images/yagya-event.jpg" alt="Maha Yagya Event">
+                    </div>
+                </div>
+
+                <div class="event-2025-card">
+                    <div class="event-2025-icon">📖</div>
+                    <h3 data-translate="events.bhagwat.title">भागवत कथा</h3>
+                    <div class="event-2025-details">
+                        <p><strong data-translate="events.priest">पुजारी:</strong> <span data-translate="events.bhagwat.priest">पंडित जी का नाम</span></p>
+                        <p><strong data-translate="events.description">विवरण:</strong> <span data-translate="events.bhagwat.desc">श्रीमद्भागवत महापुराण की कथा सुनाई जाती है। 
+                        यह कथा 7 दिनों तक चलती है और भक्तों को भगवान कृष्ण की लीलाओं का दर्शन कराती है।</span></p>
+                    </div>
+                    <div class="event-2025-image">
+                        <img src="images/bhagwat-event.jpg" alt="Bhagwat Katha Event">
+                    </div>
+                </div>
+
+                <div class="event-2025-card">
+                    <div class="event-2025-icon">🕺</div>
+                    <h3 data-translate="events.raas.title">रास लीला</h3>
+                    <div class="event-2025-details">
+                        <p><strong data-translate="events.priest">पुजारी:</strong> <span data-translate="events.raas.priest">पंडित जी का नाम</span></p>
+                        <p><strong data-translate="events.description">विवरण:</strong> <span data-translate="events.raas.desc">भगवान कृष्ण और राधा जी की रास लीला का मंचन किया जाता है। 
+                        यह कार्यक्रम रात्रि में आयोजित होता है और भक्तों को भगवान की दिव्य लीलाओं का दर्शन कराता है।</span></p>
+                    </div>
+                    <div class="event-2025-image">
+                        <img src="images/raas-leela-event.jpg" alt="Raas Leela Event">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Updates Section -->
+    <section id="updates" class="updates-section">
+        <div class="container">
+            <h2 class="section-title" data-translate="updates.title">मंदिर की नवीनतम जानकारी</h2>
+            <p class="section-subtitle" data-translate="updates.subtitle">मंदिर में होने वाली गतिविधियों और अपडेट के बारे में जानें</p>
+            
+            <div class="updates-content">
+                <div class="update-item">
+                    <div class="update-date" data-translate="updates.latest.date">[तारीख जोड़ें]</div>
+                    <div class="update-text" data-translate="updates.latest.text">
+                        यहाँ आप मंदिर की नवीनतम जानकारी और अपडेट जोड़ सकते हैं। समय-समय पर इस जगह को अपडेट करें ताकि भक्तों को मंदिर की गतिविधियों के बारे में पता चलता रहे।
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Temple Sevak Section -->
+    <section id="sevak" class="sevak-section">
+        <div class="container">
+            <h2 class="section-title" data-translate="sevak.title">मंदिर सेवक</h2>
+            <p class="section-subtitle" data-translate="sevak.subtitle">मंदिर के प्रबंधन समिति के सदस्य</p>
+            
+            <div class="sevak-grid">
+                <div class="sevak-card">
+                    <div class="sevak-avatar">
+                        <img src="images/sevak-president.jpg" alt="President" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="avatar-placeholder" style="display:none;">👤</div>
+                    </div>
+                    <h3 data-translate="sevak.president.title">अध्यक्ष</h3>
+                    <p class="sevak-name" data-translate="sevak.president.name">President</p>
+                    <p class="sevak-role" data-translate="sevak.president.role">मंदिर समिति के अध्यक्ष</p>
+                </div>
+
+                <div class="sevak-card">
+                    <div class="sevak-avatar">
+                        <img src="images/sevak-secretary.jpg" alt="Secretary" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="avatar-placeholder" style="display:none;">👤</div>
+                    </div>
+                    <h3 data-translate="sevak.secretary.title">सचिव</h3>
+                    <p class="sevak-name" data-translate="sevak.secretary.name">Secretary</p>
+                    <p class="sevak-role" data-translate="sevak.secretary.role">मंदिर के दस्तावेज और रिकॉर्ड का प्रबंधन</p>
+                </div>
+
+                <div class="sevak-card">
+                    <div class="sevak-avatar">
+                        <img src="images/sevak-treasurer.jpg" alt="Treasurer" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="avatar-placeholder" style="display:none;">👤</div>
+                    </div>
+                    <h3 data-translate="sevak.treasurer.title">कोषाध्यक्ष</h3>
+                    <p class="sevak-name" data-translate="sevak.treasurer.name">Koshadhyakhya</p>
+                    <p class="sevak-role" data-translate="sevak.treasurer.role">मंदिर के वित्तीय मामलों का प्रबंधन</p>
+                </div>
+
+                <div class="sevak-card">
+                    <div class="sevak-avatar">
+                        <img src="images/sevak-coordinator.jpg" alt="Coordinator" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="avatar-placeholder" style="display:none;">👤</div>
+                    </div>
+                    <h3 data-translate="sevak.coordinator.title">कार्यक्रम समन्वयक</h3>
+                    <p class="sevak-name" data-translate="sevak.coordinator.name">Program Coordinator</p>
+                    <p class="sevak-role" data-translate="sevak.coordinator.role">वार्षिक कार्यक्रमों का आयोजन और समन्वय</p>
+                </div>
+
+                <div class="sevak-card">
+                    <div class="sevak-avatar">
+                        <img src="images/sevak-4.jpg" alt="Sevak 4" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="avatar-placeholder" style="display:none;">👤</div>
+                    </div>
+                    <h3 data-translate="sevak.sevak4.title">सेवक 4</h3>
+                    <p class="sevak-name" data-translate="sevak.sevak4.name">Sevak 4</p>
+                    <p class="sevak-role" data-translate="sevak.sevak4.role">मंदिर सेवा में योगदान</p>
+                </div>
+
+                <div class="sevak-card">
+                    <div class="sevak-avatar">
+                        <img src="images/sevak-5.jpg" alt="Sevak 5" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="avatar-placeholder" style="display:none;">👤</div>
+                    </div>
+                    <h3 data-translate="sevak.sevak5.title">सेवक 5</h3>
+                    <p class="sevak-name" data-translate="sevak.sevak5.name">Sevak 5</p>
+                    <p class="sevak-role" data-translate="sevak.sevak5.role">मंदिर सेवा में योगदान</p>
+                </div>
+
+                <div class="sevak-card">
+                    <div class="sevak-avatar">
+                        <img src="images/sevak-6.jpg" alt="Sevak 6" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="avatar-placeholder" style="display:none;">👤</div>
+                    </div>
+                    <h3 data-translate="sevak.sevak6.title">सेवक 6</h3>
+                    <p class="sevak-name" data-translate="sevak.sevak6.name">Sevak 6</p>
+                    <p class="sevak-role" data-translate="sevak.sevak6.role">मंदिर सेवा में योगदान</p>
+                </div>
+
+                <div class="sevak-card">
+                    <div class="sevak-avatar">
+                        <img src="images/sevak-7.jpg" alt="Sevak 7" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="avatar-placeholder" style="display:none;">👤</div>
+                    </div>
+                    <h3 data-translate="sevak.sevak7.title">सेवक 7</h3>
+                    <p class="sevak-name" data-translate="sevak.sevak7.name">Sevak 7</p>
+                    <p class="sevak-role" data-translate="sevak.sevak7.role">मंदिर सेवा में योगदान</p>
+                </div>
+
+                <div class="sevak-card">
+                    <div class="sevak-avatar">
+                        <img src="images/sevak-8.jpg" alt="Sevak 8" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="avatar-placeholder" style="display:none;">👤</div>
+                    </div>
+                    <h3 data-translate="sevak.sevak8.title">सेवक 8</h3>
+                    <p class="sevak-name" data-translate="sevak.sevak8.name">Sevak 8</p>
+                    <p class="sevak-role" data-translate="sevak.sevak8.role">मंदिर सेवा में योगदान</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donate Section -->
+    <section id="donate" class="donate-section">
+        <div class="container">
+            <h2 class="section-title" data-translate="donate.title">दान करें</h2>
+            <p class="donate-subtitle" data-translate="donate.subtitle">मंदिर और कार्यक्रमों के लिए अपना योगदान दें</p>
+            
+            <div class="donate-content">
+                <div class="donate-info">
+                    <h3 data-translate="donate.info.title">आपका दान मंदिर के लिए महत्वपूर्ण है</h3>
+                    <p data-translate="donate.info.para">
+                        मंदिर के रखरखाव, वार्षिक कार्यक्रमों के आयोजन, और भगवान बिहारी जी की सेवा के लिए 
+                        आपका दान अत्यंत महत्वपूर्ण है। आपका हर योगदान मंदिर की सेवा में लगाया जाता है।
+                    </p>
+                    <div class="donation-options">
+                        <div class="donation-option">
+                            <h4 data-translate="donate.option1.title">🏛️ मंदिर रखरखाव</h4>
+                            <p data-translate="donate.option1.desc">मंदिर की मरम्मत और सुधार के लिए</p>
+                        </div>
+                        <div class="donation-option">
+                            <h4 data-translate="donate.option2.title">🎉 वार्षिक कार्यक्रम</h4>
+                            <p data-translate="donate.option2.desc">महा यज्ञ, भागवत कथा, और रास लीला के लिए</p>
+                        </div>
+                        <div class="donation-option">
+                            <h4 data-translate="donate.option3.title">🕉️ दैनिक सेवा</h4>
+                            <p data-translate="donate.option3.desc">आरती, पूजा, और प्रसाद के लिए</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="donate-form">
+                    <h3 data-translate="donate.contact.title">दान करने के लिए संपर्क करें</h3>
+                    <div class="contact-info">
+                        <p><strong data-translate="donate.contact.phone">📞 फोन:</strong> [फोन नंबर जोड़ें]</p>
+                        <p><strong data-translate="donate.contact.email">📧 ईमेल:</strong> [ईमेल जोड़ें]</p>
+                        <p><strong data-translate="donate.contact.bank">🏦 बैंक खाता:</strong> [बैंक विवरण जोड़ें]</p>
+                        <p><strong data-translate="donate.contact.address">📍 पता:</strong> <span data-translate="donate.contact.addressValue">श्री बिहारी जी मंदिर, बारी महतैन</span></p>
+                    </div>
+                    <div class="qr-code-section">
+                        <h4 data-translate="donate.qr.title">QR कोड से दान करें</h4>
+                        <div class="qr-code-container">
+                            <img src="images/donation-qr-code.jpg" alt="Donation QR Code" class="qr-code-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="qr-placeholder" style="display:none;">
+                                <p data-translate="donate.qr.placeholder">QR कोड यहाँ जोड़ें</p>
+                                <p class="qr-instruction" data-translate="donate.qr.instruction">images/donation-qr-code.jpg फ़ाइल को अपने QR कोड से बदलें</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="donate-note">
+                        <p data-translate="donate.note">💚 आपका दान मंदिर की सेवा में उपयोग किया जाएगा</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 <span data-translate="footer.copyright">श्री बिहारी जी मंदिर, बारी महतैन | सभी अधिकार सुरक्षित</span></p>
+            <p data-translate="footer.blessing">भगवान बिहारी जी की कृपा से</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
